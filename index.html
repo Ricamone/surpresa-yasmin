@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eee4">
+  <title>Uma surpresa para Yasmin ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="decoracao" aria-hidden="true">♡ ♡ ♡</div>
+
+  <main class="container">
+
+    <!-- TELA 1: ENVELOPE -->
+    <section id="telaEnvelope" class="screen active">
+      <div class="letter envelope-letter">
+        <p class="small-title">UMA PEQUENA SURPRESA</p>
+
+        <h1>Para você, Yasmin ❤️</h1>
+
+        <p class="message">
+          Preparei uma coisinha especial para você...
+        </p>
+
+        <button id="btnAbrirEnvelope" class="envelope-button" type="button">
+          <span class="envelope" aria-hidden="true">
+            <span class="envelope-back"></span>
+            <span class="envelope-paper"></span>
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-heart">♥</span>
+          </span>
+
+          <span class="open-label">Toque para abrir a cartinha 💌</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- TELA 2: CONVITE -->
+    <section id="tela1" class="screen">
+      <div class="letter">
+        <div class="system-header">
+          <span class="status-dot"></span>
+          <span>UMA MENSAGEM ESPECIAL PARA VOCÊ</span>
+        </div>
+
+        <p class="small-title">DESDE O COMEÇO DA NOSSA HISTÓRIA...</p>
+
+        <h1>Yasmin, posso te fazer uma pergunta? 💗</h1>
+
+        <!-- RELÓGIO E CONTADOR NO ESTILO ANTIGO -->
+        <div class="clock-box">
+          <p class="clock-label">AGORA SÃO</p>
+
+          <div id="relogio" class="relogio">--:--:--</div>
+
+          <p class="clock-label">DESDE 06/11/2026 ÀS 19:42</p>
+
+          <div class="counter">
+            <div class="counter-item">
+              <span id="dias">00</span>
+              <small>dias</small>
+            </div>
+
+            <div class="counter-item">
+              <span id="horas">00</span>
+              <small>horas</small>
+            </div>
+
+            <div class="counter-item">
+              <span id="minutos">00</span>
+              <small>minutos</small>
+            </div>
+
+            <div class="counter-item">
+              <span id="segundos">00</span>
+              <small>segundos</small>
+            </div>
+          </div>
+
+          <p class="counter-footer">
+            Cada segundo é uma nova oportunidade de criar lembranças. ❤️
+          </p>
+        </div>
+
+        <div class="seal">♥</div>
+
+        <p class="message">
+          Você aceita renovar nossa conversa por mais um mês? 🥹💗
+        </p>
+
+        <div class="buttons">
+          <button id="btnSim" type="button">Sim, eu aceito! ❤️</button>
+          <button id="btnNao" class="secondary" type="button">Não 😳</button>
+        </div>
+
+        <p id="mensagemNao" class="funny-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- TELA 3: RESPOSTA POSITIVA -->
+    <section id="tela2" class="screen">
+      <div class="letter">
+        <p class="small-title">EU SABIA QUE IA GOSTAR 💗</p>
+
+        <div class="big-heart">❤️</div>
+
+        <h1>Você deixou meu dia mais feliz!</h1>
+
+        <p class="message">
+          Obrigado por aceitar, Yasmin. Quero continuar conhecendo você,
+          compartilhando conversas e criando momentos especiais.
+        </p>
+
+        <p class="small-text">
+          E isso é só o começo de mais uma parte da nossa história... ✨
+        </p>
+
+        <button id="btnContinuar" class="advance" type="button">
+          Continuar 💌
+        </button>
+      </div>
+    </section>
+
+    <!-- TELA 4: MENSAGEM ROMÂNTICA -->
+    <section id="tela3" class="screen">
+      <div class="letter">
+        <p class="small-title">UM RECADO DO CORAÇÃO</p>
+
+        <div class="seal">♡</div>
+
+        <h1>Uma conversa de cada vez...</h1>
+
+        <p class="message">
+          Às vezes, as coisas mais bonitas começam de um jeito simples:
+          com uma conversa, uma risada ou uma mensagem inesperada.
+        </p>
+
+        <p class="message">
+          Gosto de ter você nos meus dias e de descobrir, aos poucos,
+          cada detalhe da pessoa incrível que você é.
+        </p>
+
+        <p class="signature">
+          Com carinho, para você. ❤️
+        </p>
+
+        <button id="btnPrimeiraSurpresa" class="advance" type="button">
+          Ver a primeira surpresa 💌
+        </button>
+      </div>
+    </section>
+
+    <!-- TELA 5: PRIMEIRA SURPRESA -->
+    <section id="telaFinal" class="screen">
+      <div class="letter">
+        <p class="small-title">UMA SURPRESA FEITA COM CARINHO</p>
+
+        <div class="big-heart">💗</div>
+
+        <h1>Essa é só a primeira surpresa...</h1>
+
+        <p class="message">
+          Espero que essa pequena lembrança consiga arrancar um sorriso
+          seu, assim como nossas conversas conseguem arrancar sorrisos meus.
+        </p>
+
+        <p class="small-text">
+          Preparei mais uma mensagem para você.
+        </p>
+
+        <button id="btnIrParaYasmin" class="advance" type="button">
+          Abrir sua mensagem 💌
+        </button>
+      </div>
+    </section>
+
+    <!-- TELA 6: CARTA PARA YASMIN -->
+    <section id="telaYasmin" class="screen">
+      <div class="letter yasmin-message">
+        <p class="small-title">FEITO ESPECIALMENTE PARA VOCÊ</p>
+
+        <h1>💌 Para você, Yasmin ❤️</h1>
+
+        <p class="message">
+          Yasmin, essa é a primeira surpresa, mas espero que seja apenas
+          o começo de muitas outras.
+        </p>
+
+        <p class="message">
+          Quero que você saiba que cada conversa nossa tem um lugar
+          especial nos meus dias. Gosto de falar com você, de rir com você
+          e de conhecer cada vez mais essa pessoa incrível que você é.
+        </p>
+
+        <p class="message">
+          Não sei o que o futuro nos reserva, mas sei que quero continuar
+          vivendo esses pequenos momentos com você, criando lembranças e
+          encontrando novos motivos para sorrir.
+        </p>
+
+        <p class="message">
+          Que a nossa história continue sendo escrita, uma conversa de
+          cada vez. 💗
+        </p>
+
+        <p class="signature">
+          Com carinho, para você, Yasmin. ❤️
+        </p>
+
+        <button id="btnAvancarYasmin" class="advance" type="button">
+          Avançar 💗
+        </button>
+      </div>
+    </section>
+
+    <!-- TELA 7: SURPRESA SECRETA -->
+    <section id="telaSecreta" class="screen">
+      <div class="letter secret-letter">
+        <p class="small-title">UM ÚLTIMO SEGREDINHO...</p>
+
+        <div class="big-heart secret-heart">💖</div>
+
+        <h1>Yasmin, você é especial!</h1>
+
+        <p class="message">
+          Se você chegou até aqui, quero que saiba que fiz tudo isso
+          pensando em você.
+        </p>
+
+        <div class="secret-note">
+          <span>♡</span>
+          <p>
+            Que venham muitas conversas, risadas, surpresas e momentos
+            bons. Um dia de cada vez. ❤️
+          </p>
+          <span>♡</span>
+        </div>
+
+        <p class="signature">
+          Com carinho. 💌
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="chuvaCoracoes" aria-hidden="true"></div>
+
+  <footer>
+    Feito com carinho ❤️
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
